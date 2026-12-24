@@ -23,10 +23,10 @@ AUTO_TRA ~sarevokromance/translations/%s~
 
 ALWAYS
   // No exception, everything needs to be converted
-  ACTION_DEFINE_ARRAY SareRomnoconvert BEGIN sarevokromance END
+  ACTION_DEFINE_ARRAY SareRomnoconvert BEGIN END
 
   // any tra files used in LANGUAGE need to be reloaded after UTF-8 conversion
-  ACTION_DEFINE_ARRAY SareRomreload BEGIN END
+  ACTION_DEFINE_ARRAY SareRomreload BEGIN sarevokromance END
 
   LAF HANDLE_CHARSETS
     INT_VAR
