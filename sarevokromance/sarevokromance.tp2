@@ -1,7 +1,7 @@
 // --------------------------------------
 // Sarevok Romance Setup
 //
-// Version:   V1.4
+// Version:   V1.5
 // Author(s): Aeryn
 // --------------------------------------
 // Backup directory
@@ -11,7 +11,7 @@ BACKUP ~sarevokromance/backup~
 AUTHOR ~kae@spellholdstudios.net~
 
 // Version
-VERSION ~1.4~
+VERSION ~1.5~
 
 // Readme
 README ~sarevokromance/sarevokromance_readme.html~
