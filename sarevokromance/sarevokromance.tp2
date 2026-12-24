@@ -1,7 +1,7 @@
 // --------------------------------------
 // Sarevok Romance Setup
 //
-// Version:   V1.4
+// Version:   V1.5
 // Author(s): Aeryn
 // --------------------------------------
 // Backup directory
@@ -11,7 +11,7 @@ BACKUP ~sarevokromance/backup~
 AUTHOR ~kae@spellholdstudios.net~
 
 // Version
-VERSION ~1.4~
+VERSION ~1.5~
 
 // Readme
 README ~sarevokromance/sarevokromance_readme.html~
@@ -31,6 +31,7 @@ ALWAYS
   LAF HANDLE_CHARSETS
     INT_VAR
       infer_charsets = 1
+	  from_utf8 = 1
     STR_VAR
       tra_path = EVAL ~%MOD_FOLDER%/Translations~
       noconvert_array = SareRomnoconvert
@@ -49,7 +50,10 @@ LANGUAGE ~Polish (by Astharoshe, member of SoM)~
 LANGUAGE ~Russian (by HelenAzura, Dajdre, Larite & Arcanecoast.ru)~
          ~Russian~
          ~sarevokromance/translations/russian/sarevokromance.tra~
-
+LANGUAGE ~Simplified Chinese (by Alex Lunau from T.R.O.W.)~
+         ~schinese~
+         ~sarevokromance/translations/schinese/sarevokromance.tra~
+		 
 // Component
 BEGIN @1
   REQUIRE_PREDICATE GAME_IS ~tob bgt bg2ee eet~ @2
@@ -102,12 +106,8 @@ COPY_EXISTING ~finsol01.dlg~ ~override~
               ~nalia25j.dlg~ ~override~
               ~minsc25j.dlg~ ~override~
   DECOMPILE_DLG_TO_D
-    REPLACE_TEXTUALLY ~IsValidForPartyDialog("Sarevok")
-!Alignment("Sarevok",MASK_EVIL)~
-            ~IsValidForPartyDialog("Sarevok") !Global("LS#SarevokRomanceActive","GLOBAL",2) !Alignment("Sarevok",MASK_EVIL)~
-    REPLACE_TEXTUALLY ~IsValidForPartyDialog("Sarevok")
-Alignment("Sarevok",MASK_EVIL)~
-            ~IsValidForPartyDialog("Sarevok") !Global("LS#SarevokRomanceActive","GLOBAL",2) Alignment("Sarevok",MASK_EVIL)~
+    REPLACE_TEXTUALLY ~\(IsValidForPartyDialog\(ue\)?("Sarevok")\)[ %TAB%%WNL%]+\(!?Alignment("Sarevok",MASK_EVIL)\)~
+            ~\1 !Global("LS#SarevokRomanceActive","GLOBAL",2) \3~
   COMPILE_D_TO_DLG
 BUT_ONLY_IF_IT_CHANGES
 

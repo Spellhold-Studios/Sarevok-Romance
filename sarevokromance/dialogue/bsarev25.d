@@ -108,7 +108,7 @@ InMyArea("Sarevok")
 !StateCheck("Sarevok",CD_STATE_NOTVALID) 
 InParty(Myself) 
 !StateCheck(Myself,CD_STATE_NOTVALID)
-Global("LS#SarevokImoenPC","GLOBAL",3)
+Global("LS#SarevokImoenPC","GLOBAL",1)
 Global("LS#SarevokImoen","GLOBAL",0)
 ~ 
 THEN ~BIMOEN25~ LS#sareimmy1
