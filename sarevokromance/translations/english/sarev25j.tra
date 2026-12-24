@@ -342,7 +342,7 @@
 @341  = ~Hah, then I expect you to prove it the next time we do battle with a real enemy.~
 @342  = ~Come. Let us not continue to waste time.~
 @343  = ~Begin thus. (Sarevok raises his weapon above his head in a solid, two-handed grip, then holds the pose. The muscles on his neck and arms bulge under the weapon's weight, but he doesn't seem be to straining.)~
-@344  = ~(Mimick his pose.)~
+@344  = ~(Mimic his pose.)~
 @345  = ~You know...on second thought, maybe we should just get moving.~
 @346  = ~Forget this. Let's go.~
 @347  = ~(You heft your weapon and hold the position as easily as he does.)~
@@ -916,7 +916,7 @@
 @915  = ~I misjudged you as well. I did not think you could keep up with me last night, but you proved your worth.~
 @916  = ~Let me go now.~
 @917  = ~Wonderful. Let's get moving, shall we?~
-@918  = ~Am I to then assume that this is not a one time occurance, <CHARNAME>?~
+@918  = ~Am I to then assume that this is not a one time occurrence, <CHARNAME>?~
 @919  = ~You assume correctly. I expect compliance whenever I have need of you.~
 @920  = ~I believe it would be in both our best interests if we shared a bed whenever possible.~
 @921  = ~I'm not sure.~
@@ -2178,8 +2178,8 @@
 @2177 = ~You don't want to tell me.~
 @2178 = ~Forget it.~
 @2179 = ~Gladly.~
-@2180 = ~In regards to your inscesant questions? No.~
-@2181 = ~If you must know and truly cannot guess for youself, then yes, I do feel different now.~
+@2180 = ~In regards to your incessant questions? No.~
+@2181 = ~If you must know and truly cannot guess for yourself, then yes, I do feel different now.~
 @2182 = ~How?~
 @2183 = ~Elaborate.~
 @2184 = ~What a truly prolific reply.~
@@ -2268,7 +2268,7 @@
 @2267 = ~No, and you will live longer if you heed these words of wisdom: trust no one.~
 @2268 = ~You can only be blind for so long, <CHARNAME>. Eventually you will have to face the fact that trust is a weakness, one which can be easily exploited.~
 @2269 = ~Balthazar is arrogant and self-righteous, but insecure. He has secrets. Why would he cower behind these walls if he has nothing to hide?~
-@2270 = ~I agree. This is overkill for a simple monastary.~
+@2270 = ~I agree. This is overkill for a simple monastery.~
 @2271 = ~Maybe you're right.~
 @2272 = ~Maybe those walls just make him feel safe.~
 @2273 = ~If he's hiding something from me, we'll find a way around those walls and make him talk.~
@@ -2284,7 +2284,7 @@
 @2283 = ~Then why did you bother to ask?~
 @2284 = ~Hah, those sound more like personality traits than mistakes.~
 @2285 = ~Yes, exactly.~
-@2286 = ~Look at the Bhaalspawn we have seen so far in our traveles. They are *weak* at best, aside from a handful that rise above the rest and survive a bit longer. If Bhaal had only produced a few heirs, I wonder if perhaps they would have been stronger.~
+@2286 = ~Look at the Bhaalspawn we have seen so far in our travels. They are *weak* at best, aside from a handful that rise above the rest and survive a bit longer. If Bhaal had only produced a few heirs, I wonder if perhaps they would have been stronger.~
 @2287 = ~Yes, but Bhaal did what he thought was best - spread himself out as much as possible to better his chances of returning.~
 @2288 = ~But he didn't care if they were strong or not. In fact, the weaker they were, the easier it would be for him to reclaim his essence.~
 @2289 = ~I don't think it would have made a difference. This taint within the Children...it's not something a mortal body can handle for very long. Eventually even the strongest will falter.~
@@ -2390,7 +2390,7 @@
 @2389 = ~Hah, I would think you would be used to it by now.~
 @2390 = ~How does someone get used to being hunted and hounded for crimes they didn't even commit?~
 @2391 = ~It's still irritating. Why must they blame *me* for everything?~
-@2392 = ~I suppose I am. Still, it is an inconvenice I could live without.~
+@2392 = ~I suppose I am. Still, it is an inconvenience I could live without.~
 @2393 = ~Let them come. They can continue their hunt and I will continue to cut them down. Fools.~
 @2394 = ~Whatever. Let's keep going.~
 @2395 = ~Yes, we are in agreement on that.~
