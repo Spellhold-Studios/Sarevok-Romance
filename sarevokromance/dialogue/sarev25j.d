@@ -3488,7 +3488,7 @@ END
 
 IF ~~ LS#sarewk3.done
 SAY @1193
-IF ~~ DO ~SetGlobal("LS#SarevokRomance","GLOBAL",3)~ EXIT
+IF ~~ DO ~SetGlobal("LS#SarevokRomanceActive","GLOBAL",3)~ EXIT
 END
 
 IF ~~ LS#sarewk3.good

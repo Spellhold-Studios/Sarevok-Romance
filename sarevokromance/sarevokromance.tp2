@@ -106,12 +106,8 @@ COPY_EXISTING ~finsol01.dlg~ ~override~
               ~nalia25j.dlg~ ~override~
               ~minsc25j.dlg~ ~override~
   DECOMPILE_DLG_TO_D
-    REPLACE_TEXTUALLY ~IsValidForPartyDialog("Sarevok")
-!Alignment("Sarevok",MASK_EVIL)~
-            ~IsValidForPartyDialog("Sarevok") !Global("LS#SarevokRomanceActive","GLOBAL",2) !Alignment("Sarevok",MASK_EVIL)~
-    REPLACE_TEXTUALLY ~IsValidForPartyDialog("Sarevok")
-Alignment("Sarevok",MASK_EVIL)~
-            ~IsValidForPartyDialog("Sarevok") !Global("LS#SarevokRomanceActive","GLOBAL",2) Alignment("Sarevok",MASK_EVIL)~
+    REPLACE_TEXTUALLY ~\(IsValidForPartyDialog\(ue\)?("Sarevok")\)[ %TAB%%WNL%]+\(!?Alignment("Sarevok",MASK_EVIL)\)~
+            ~\1 !Global("LS#SarevokRomanceActive","GLOBAL",2) \3~
   COMPILE_D_TO_DLG
 BUT_ONLY_IF_IT_CHANGES
 

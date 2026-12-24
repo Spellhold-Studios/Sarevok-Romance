@@ -98,7 +98,7 @@ IF
 THEN
   RESPONSE #100
     SetGlobal("LS#SarevokRomanceLT8","GLOBAL",1)
-    RealSetGlobalTimer("LS#SarevokRomanceLovetalkTimer","GLOBAL",100)
+    RealSetGlobalTimer("LS#SarevokLovetalkTimer","GLOBAL",100)
 END
 
 IF
